@@ -14,7 +14,8 @@ Name-Shreevatsa Patil
 Roll No-1705
 |SL.NO|LINK ADDRESS|lIST THE PRODUCT FEATURES,WHAT ALL IT DOES|MECHANICAL COMPONENTS|ELECTRONIC COMPONENTS|
 |-----|------------|------------------------------------------|---------------------|---------------------|
-|1.|https://blog.dataart.com/bots-and-the-music-industry-a-vision-of-the-future|Walking drum bot:This bot is self controlled and creates percussion sounds,drum beats and patterns.IIt has pressure pad to the needful actions|Aluminium foils,Drum sticks,manipulators,pressure pad.driveplane|Voltage elevator module,motors and SR05 sensors,sound sampler,autorange digital multimeter,transistor|2.|https://create.arduino.cc/projecthub/FrancoMolina/drumcube-an-arduino-robot-drummer-04255a|
+|1.|https://blog.dataart.com/bots-and-the-music-industry-a-vision-of-the-future|Walking drum bot:This bot is self controlled and creates percussion sounds,drum beats and patterns.IIt has pressure pad to the needful actions|Aluminium foils,Drum sticks,manipulators,pressure pad.driveplane|Voltage elevator module,motors and SR05 sensors,sound sampler,autorange digital multimeter,transistor|
+|2.|https://create.arduino.cc/projecthub/FrancoMolina/drumcube-an-arduino-robot-drummer-04255a|The musical bot is programmed in such a way that it can create many types of beats.By the given commands the musical bot produces the pleasant music.|Air muscles,Control system:CPU,wooden materials like axle,PCB perboard,Servo motor.|Tractile switch,Slide switch,Piezo motors,Amplifier,controller.Transducer,Resistor.|
 
 
 
