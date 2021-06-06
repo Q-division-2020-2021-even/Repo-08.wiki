@@ -1,1 +1,14 @@
-Welcome to the Repo-08 wiki!
+# ENGINEERING EXPLORATION
+
+## Course Project:Musical Bot
+
+Team Details:
+
+Team No:-08 
+
+|Roll No|Student Name|
+|-------|------------|
+|1754|Muskan |
+|1718|Pragya J|
+|1741|Sam A|
+|1705|Shreevatsa Patil|
