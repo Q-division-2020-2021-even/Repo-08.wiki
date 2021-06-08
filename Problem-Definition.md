@@ -54,3 +54,7 @@
 |F3.|The robot should beat the beats fast  
 |F4.| The bot should be entertaining for students 
 
+
+# TASK B.2
+
+
