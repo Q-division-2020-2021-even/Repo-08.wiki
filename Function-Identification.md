@@ -14,8 +14,7 @@
 
 |Playing Drum beats|Playing rhymes\poems|Indications|Casing|
 |------------------|--------------------|-----------|------|
-| Hold the drum stick.|Display choices as an input.|The machine is on/off|Construction of  drum stick holder
+| Hold the drum stick.|Display choices as an input.|The machine is on/off|Construction of  drum stick holder|
 |Grip the drum sticks.|Read the choice for the given input.|Completion of playing music of one rhyme.|Wooden supporters to support the drum sticks
 |Movement of drumstick upside down.|Process the input and execute according to the programme written for it to execute.|Initiation of playing drum beats for next rhyme|Make dolls strike as the drum beats.|
-	
-|Sensing the drums to produce the drum beat.|						
+|Sensing the drums to produce the drum beat.||Repitition of the same music to be played again.|						
