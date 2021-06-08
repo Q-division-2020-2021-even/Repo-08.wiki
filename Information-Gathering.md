@@ -20,11 +20,24 @@ Roll No-1705
 
 ## Task 1-Result table for individual work for student 03(Alphabetical ordering of names)
 Name-Pragya J
+
 ROLL NO-1718
 
 |SL.NO|LINK ADDRESS|lIST THE PRODUCT FEATURES,WHAT ALL IT DOES|MECHANICAL COMPONENTS|ELECTRONIC COMPONENTS|
 |-----|------------|------------------------------------------|---------------------|---------------------|
-|1.|https://www.instructables.com/DrumCube-an-Arduino-Robot-Drummer/|This robot is able to play drums with music and play different types of music beats which is very entertaining for the society|switch , drum stick, voltage elevators, microphone|
+|1.|https://www.instructables.com/DrumCube-an-Arduino-Robot-Drummer/|This robot is able to play drums with music and play different types of music beats which is very entertaining for the society|switch , drum stick, voltage elevators, microphone|Arduino UNO(the brain of the robot) , resistors, DC motors, power supply, capacitors|
+|02.|https://www.robotshop.com/community/forum/t/how-to-make-a-yellow-drum-machine/12827|This robot senses the object and bang the object and produces music .This robot is self controlled and will be very fun with kids|Wheel axle, drum stick, battery holder, speakers, cable ties, male header pins.|IR sensor(to senses the object) , servo motor(to control the robot) , motor drive, bread board | 
+
+
+## Task 1-Result table for individual work for student 04(Alphabetical ordering of names)
+Name-Sam A
+
+ROLL NO-1741
+
+|SL.NO|LINK ADDRESS|lIST THE PRODUCT FEATURES,WHAT ALL IT DOES|MECHANICAL COMPONENTS|ELECTRONIC COMPONENTS|
+|-----|------------|------------------------------------------|---------------------|---------------------|
+|1.|https://youtu.be/cHvxF7ze5EY|the robot will able to play any part of the drums with perfect timing and with given tempo by the user and it should follow the given BPM|holders , drum sticks , screws, rubber heads|arduino , diodes ,resistors , pins.|
+|02.|https://www.instructables.com/Arduino-Controlled-Robotic-Drum/|this drum playing bot can be made to play a whole drum set and it can also be controlled through midi these types of bot plays drums by the given time signature but not according to a song given.|holders , drum sticks ,  bolts , nuts , steel hanger strap , binding posts|(x6) Arduino Uno,(x6) Arduino Motor Shield,(x1) 7" x 5" x 3" project enclosure,(x1) Terminal strip,(x2) 18 AWG speaker wire,(x3) Panel mount power socket,(x3) Panel mount power socket,(x1) 1/4" mono jack,(x1) 1/4" mono plug,(x1) 4" zip tie|
 
 
 
