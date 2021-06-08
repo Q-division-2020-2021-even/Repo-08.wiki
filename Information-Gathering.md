@@ -18,6 +18,17 @@ Roll No-1705
 |2.|https://create.arduino.cc/projecthub/FrancoMolina/drumcube-an-arduino-robot-drummer-04255a|The musical bot is programmed in such a way that it can create many types of beats.By the given commands the musical bot produces the pleasant music.|Air muscles,Control system:CPU,wooden materials like axle,PCB perboard,Servo motor.|Tractile switch,Slide switch,Piezo motors,Amplifier,controller.Transducer,Resistor.|
 
 
+## Task 1-Result table for individual work for student 03(Alphabetical ordering of names)
+Name-Pragya J
+ROLL NO-1718
+
+|SL.NO|LINK ADDRESS|lIST THE PRODUCT FEATURES,WHAT ALL IT DOES|MECHANICAL COMPONENTS|ELECTRONIC COMPONENTS|
+|-----|------------|------------------------------------------|---------------------|---------------------|
+|1.|https://www.instructables.com/DrumCube-an-Arduino-Robot-Drummer/|This robot is able to play drums with music and play different types of music beats which is very entertaining for the society|switch , drum stick, voltage elevators, microphone|
+
+
+
+
 
 
 
