@@ -14,6 +14,7 @@
 ![](https://github.com/Q-division-2020-2021-even/Repo-08/blob/main/Design_1705.jpeg)
 
 ## Design_1718
+![](https://github.com/Q-division-2020-2021-even/Repo-08/blob/main/photo_2021-06-13_19-57-03.jpg)
 
 ## Design_1754
 
