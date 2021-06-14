@@ -22,7 +22,7 @@
 |Movement of drumstick upside down|	DC motor|	Stepper Motor|	Servo|	Motor pair bracket|YES|
 |Sensing the drums to produce the drum beat|	 Ultrosonic sensor|	Ultrasonic sensor|	Proximity Sensor|	Photoelectric sensor|YES|
 |Display choices as an input.|	LED [display panel]	|	Mobile/Laptop|	Led[display panel]|NO|
-|Turn machine on/off|	Switch	|Toggle Switch	|On/Off button|	Push button|YES|
+|Turn machine on/off|	Switch	|Toggle Switch	|On/Off button|Push button|YES|
 |Repitition of the same music to be played again.|	Buzzer|	Mic|	Speaker|	Microprocessor|YES|
 
 
