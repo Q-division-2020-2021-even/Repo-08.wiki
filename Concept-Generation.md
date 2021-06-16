@@ -8,7 +8,7 @@
 |Grip the drum sticks|VACCUM GRIPPER|RG2 GRIPPER|PRECISION GRIPPER|PNEUMATIC GRIPPER|
 |Movement of drumstick upside down|Motor pair bracket|Servo|DC motor|stepper motor|
 |Sensing the drums to produce the drum beat|Proximity Sensor|Tilt sensor|Photoelectyric sensor|Ultrasonic sensor
-|Display choices as an input.|Mobile /Laptop|Laptop|VDFs||
+|Display choices as an input.|Mobile /Laptop|LED(Display panel)|VDFs||
 |Turn machine on/off|Toggle switch|Switch|On\Off button|Push button|
 |Repitition of music|Microprocessor|Buzzer|Mic|Speaker |
 
