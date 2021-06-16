@@ -19,3 +19,18 @@
 |Score (-)||		-13|	-15|	-8||
 |Total	||	22|	17|	24||
 
+
+|Design No.|	Objective	|Score Allocated|	Justification for the Score|
+|----------|--------------------|---------------|----------------------------------|
+|1 (1705)|Safety|	9|	It has many electric connection as compare to datum|
+||Ease of Use|	-7|	Complicated circute connection|
+||Beat sound|	18|	As it has many circuit connection beating drum and playing rhymes\poems become easy for bot|
+||Size of bot|	-6|	It occupy more space as compare to datum|
+||Cost|	8|	It is expensive as compare datum|
+|2 (1718)|Safety|	9|	Operating robotic arm may be comfortable|
+||Ease of Use|	7|	Operating robotic arm is easy as compare to datum|
+||Beat sound|	-9|	As it can beat only 1 drum beat at a time as compared to datum|
+||Size of bot|	-6|	It acquire large space as compared to datum|
+||Cost|	18	|It is more expensive as compare datum|
+|3 (1741)|
+
