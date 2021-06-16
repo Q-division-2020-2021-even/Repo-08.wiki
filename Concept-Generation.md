@@ -4,7 +4,7 @@
 
 |Subfunctions|Means 1|Means 2|Means 3|Means 4|
 |------------|-------|-------|-------|-------|
-| Hold the drum stick|WOODEN CASE|ROBOTIC ARM|SOFTHAND MACHINE||
+| Hold the drum stick|Wooden case|ROBOTIC ARM|SOFTHAND MACHINE||
 |Grip the drum sticks|VACCUM GRIPPER|RG2 GRIPPER|PRECISION GRIPPER|PNEUMATIC GRIPPER|
 |Movement of drumstick upside down|Motor pair bracket|Servo|DC motor|stepper motor|
 |Sensing the drums to produce the drum beat|Proximity Sensor|Tilt sensor|Photoelectyric sensor|Ultrasonic sensor
