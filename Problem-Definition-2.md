@@ -34,15 +34,17 @@
 |5.|The bot should be playful so that children can play with bot.|Children|Common with 4|
 |6.|The bot should play rhymes beat.|Children|Unique|
 
-# Task F: Combined Problem definition for both users
+# Task F: Combined Problem definition for both users:
 
-1}Design a musical bot which can play a drum set. The drum has 2ft*2ft*2ft dimensions and a weight of 4kg. 
+Design a musical bot which can play a drum set. The drum has 2ft*2ft*2ft dimensions and a weight of 4kg. 
 
-2}For drum musical bot, the bot should play music of poems,the drum bot should have loud beat sound,the bot should be user friendly , the whole set should be easy to use and the bot should be lightweight and small. 
- 
-3}The bot should play the instrument for atleast 10 min. The size of the bot should be 2ft*2ft*2ft . The max cost of bot should not exceed above Rs4000 and weight should not be above 4kg. The bot should play atleast 2 rhyme beats.
+For drum musical bot, the bot should play music of poems,the drum bot should have loud beat sound,the bot should be user friendly , the whole set should be easy to use and the bot should be lightweight and small. The bot should be safe and entertaining for children. 
 
-4}The bot plays the drum  with the rhymes beat.It entertains the kids and makes them joyful.It is controlled wirelessly and is user friendly without causing any harm .It plays the music of various poems.
+The bot should play the instrument for atleast 10 min. The size of the bot should be 2ft*2ft*2ft . The max cost of bot should not exceed above Rs4000 and weight should not be above 4kg. The bot should play atleast 2 rhyme beats. The bot should play atleast 5 beat sounds in 10 min duration. For the decorative purpose and the bot to look attractive for children ,bot should have atleast 5 cartoon pictures. 
+
+The bot plays the drum  with the rhymes beat.It entertains the kids and makes them joyful and it can also beat the beats fast.It is controlled wirelessly and is user friendly without causing any harm .It plays the music of various poems. If the bot plays games for children it would be better.
+
+
 
 
 
