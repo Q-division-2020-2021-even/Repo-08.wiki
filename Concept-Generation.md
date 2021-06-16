@@ -8,7 +8,7 @@
 |Grip the drum sticks|VACCUM GRIPPER|RG2 GRIPPER|PRECISION GRIPPER|PNEUMATIC GRIPPER|
 |Movement of drumstick upside down|Motor pair bracket|Servo|DC motor|stepper motor|
 |Sensing the drums to produce the drum beat|Proximity Sensor|Tilt sensor|Photoelectyric sensor|Ultrasonic sensor
-|Display choices as an input.|Mobile /Laptop|LED[display panel]|VDFs||
+|Display choices as an input.|Mobile /Laptop|Laptop|VDFs||
 |Turn machine on/off|Toggle switch|Switch|On\Off button|Push button|
 |Repitition of music|Microprocessor|Buzzer|Mic|Speaker |
 
@@ -26,7 +26,7 @@
 |Repitition of the same music to be played again.|	Buzzer|	Mic|	Speaker|	Microprocessor|YES|
 
 ## Design_1705
-![](https://github.com/Q-division-2020-2021-even/Repo-08/blob/main/Design_1705.jpeg)
+![](https://github.com/Q-division-2020-2021-even/Repo-08/blob/main/photo_2021-06-16_15-03-36.jpg)
 
 ## Design_1718
 ![](https://github.com/Q-division-2020-2021-even/Repo-08/blob/main/photo_2021-06-13_19-57-03.jpg)
