@@ -38,7 +38,7 @@
 
 Design a musical bot which can play a drum set. The drum has 2ft*2ft*2ft dimensions and a weight of 4kg. 
 
-For drum musical bot, the bot should play music of poems,the drum bot should have loud beat sound,the bot should be user friendly , the whole set should be easy to use and the bot should be lightweight and small. The bot should be safe and entertaining for children. 
+For drum musical bot, the bot should play music of poems,the drum bot should have loud beat sound,the bot should be user friendly , the whole set should be easy to use and the bot should be lightweight and small. The bot should be safe and entertaining for children. The bot should be cost effective.
 
 The bot should play the instrument for atleast 10 min. The size of the bot should be 2ft*2ft*2ft . The max cost of bot should not exceed above Rs4000 and weight should not be above 4kg. The bot should play atleast 2 rhyme beats. The bot should play atleast 5 beat sounds in 10 min duration. For the decorative purpose and the bot to look attractive for children ,bot should have atleast 5 cartoon pictures. 
 
