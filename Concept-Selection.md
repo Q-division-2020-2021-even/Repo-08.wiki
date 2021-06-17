@@ -10,14 +10,14 @@
 # TASK 2
 |Design Objectives|Weights|Design 1|Design 2|Design 3|Design 4|
 |-----------------|-------|--------|--------|--------|--------|
-|Safety	|9	|  +|	 +	|      ++|	Datum|
-|Ease of use	|7|	-|	 +|	           ++|	Datum|
-|Size of bot	|6	|    -|	 -|	0|	Dtatum|
-|Beat sound	|9|	      ++|	-|	0|	Datum|
-|Cost|	8|	 +|	 ++|	-|	Datum|
-|Score(+)||		35|	32|	32||
+|Safety	|9	|  +|	 0	|      Datum|	0|
+|Ease of use	|7|	-|	 -|	       Datum    |	-|
+|Size of bot	|6	|    -|	 -|	Datum|	-|
+|Beat sound	|9|	      ++|	+|	Datum|	++|
+|Cost|	8|	 0|	 ++|	Datum|	+|
+|Score(+)||		27|	32|	32||
 |Score (-)||		-13|	-15|	-8||
-|Total	||	22|	17|	24||
+|Total	||	14|	12|	   |       13||
 
 # TASK 3
 |Design No.|	Objective	|Score Allocated|	Justification for the Score|
