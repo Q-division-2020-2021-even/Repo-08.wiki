@@ -15,8 +15,8 @@
 |Size of bot	|6	|    -|	 -|	Datum|	-|
 |Beat sound	|9|	      ++|	+|	Datum|	++|
 |Cost|	8|	 0|	 ++|	Datum|	+|
-|Score(+)||		27|	32|	32||
-|Score (-)||		-13|	-15|	-8||
+|Score(+)||		27|	25|	  |         26||
+|Score (-)||		-13|	-13|	   |        -13||
 |Total	||	14|	12|	   |       13||
 
 # TASK 3
