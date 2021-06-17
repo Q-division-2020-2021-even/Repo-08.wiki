@@ -26,20 +26,20 @@
 ||Ease of Use|	-7|	Complicated circute connection|
 ||Beat sound|	18|	As it has many circuit connection beating drum and playing rhymes\poems become easy for bot|
 ||Size of bot|	-6|	It occupy more space as compare to datum|
-||Cost|	8|	It is expensive as compare datum|
-|2 (1718)|Safety|	9|	Operating robotic arm may be comfortable|
-||Ease of Use|	7|	Operating robotic arm is easy as compare to datum|
-||Beat sound|	-9|	As it can beat only 1 drum beat at a time as compared to datum|
+||Cost|	0|	Similar as datum|
+|2 (1718)|Safety|	0|	In case of safety the bot is same as datum|
+||Ease of Use|	-7|	Operating robotic arm is not so easy to operate as compare to datum|
+||Beat sound|	9|	As it can beat only 1 drum beat at a time as compared to datum|
 ||Size of bot|	-6|	It acquire large space as compared to datum|
 ||Cost|	18	|It is more expensive as compare datum|
-|3 (1741)|Safety|	18|	It is simple and safer for children|
-||Ease of Use	|14|	It is easy to use as compare to datum|
-||Beat sound|	0|	It has same mechanisims as datum|
-||Size of bot|	0|	This bot has same volume\size as that of datum has|
-||Cost|	-8	|This bot is less expansive as compare to datum|
-|4 (1754)|Safety|	0|	Datum|
-||Ease of Use|	0	|Datum|
+|3 (1741)|Safety|	0|	Datum|
+||Ease of Use	|0|	Datum|
 ||Beat sound|	0|	Datum|
 ||Size of bot|	0|	Datum|
-||Cost	|0	|Datum|
+||Cost|	0	|   Datum|
+|4 (1754)|Safety|	0|	similar as datum in case of safety|
+||Ease of Use|	-8	|little complicated as compare to datum|
+||Beat sound|	18|	It can beat the drum with different tunes compared to datum |
+||Size of bot|	-6|	It occupies more space compared to datum|
+||Cost	|9	|It expensive as compare datum|
 
