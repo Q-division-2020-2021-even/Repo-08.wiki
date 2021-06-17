@@ -4,13 +4,13 @@
 
 |Subfunctions|Means 1|Means 2|Means 3|Means 4|
 |------------|-------|-------|-------|-------|
-| Hold the drum stick|Wooden case ![](https://github.com/Q-division-2020-2021-even/Repo-08/blob/main/wooden%20case.jpg)|ROBOTIC ARM|SOFTHAND MACHINE||
-|Grip the drum sticks|VACCUM GRIPPER|RG2 GRIPPER|PRECISION GRIPPER|PNEUMATIC GRIPPER|
-|Movement of drumstick upside down|Motor pair bracket|Servo|DC motor|stepper motor|
-|Sensing the drums to produce the drum beat|Proximity Sensor|Tilt sensor|Photoelectyric sensor|Ultrasonic sensor
-|Display choices as an input.|Mobile /Laptop|LED(Display panel)|VDFs||
-|Turn machine on/off|Toggle switch|Switch|On\Off button|Push button|
-|Repitition of music|Microprocessor|Buzzer|Bluetooth speaker|Speaker |
+| Hold the drum stick|Wooden case ![](https://github.com/Q-division-2020-2021-even/Repo-08/blob/main/wooden%20case.jpg)|ROBOTIC ARM![](https://github.com/Q-division-2020-2021-even/Repo-08/blob/main/arm.jpg)|SOFTHAND MACHINE![](//github.com/Q-division-2020-2021-even/Repo-08/blob/main/softhand%20machine.jpg)||
+|Grip the drum sticks|VACCUM GRIPPER![](//github.com/Q-division-2020-2021-even/Repo-08/blob/main/vaccum%20gripper.jpg)|RG2 GRIPPER![](//github.com/Q-division-2020-2021-even/Repo-08/blob/main/RG2.jpg)|PRECISION GRIPPER![](https://github.com/Q-division-2020-2021-even/Repo-08/blob/main/precision.jpg)|PNEUMATIC GRIPPER![](https://github.com/Q-division-2020-2021-even/Repo-08/blob/main/pneumatic.jpg)|
+|Movement of drumstick upside down|Motor pair bracket|Servo![](https://github.com/Q-division-2020-2021-even/Repo-08/blob/main/servo%20motor.jpg)|DC motor![](https://github.com/Q-division-2020-2021-even/Repo-08/blob/main/dc%20motor.jpg)|stepper motor![](//github.com/Q-division-2020-2021-even/Repo-08/blob/main/stepper%20motor.jpg)|
+|Sensing the drums to produce the drum beat|Proximity Sensor![](https://github.com/Q-division-2020-2021-even/Repo-08/blob/main/proximity%20sensor.jpg)|Tilt sensor![](//github.com/Q-division-2020-2021-even/Repo-08/blob/main/tilt%20sensor.jpg)|Photoelectric sensor![](https://github.com/Q-division-2020-2021-even/Repo-08/blob/main/photo%20sensor.jpg)|Ultrasonic sensor![](https://github.com/Q-division-2020-2021-even/Repo-08/blob/main/ultrasonic%20sensor.jpg)|
+|Display choices as an input.|Mobile /Laptop![](https://github.com/Q-division-2020-2021-even/Repo-08/blob/main/mobile.jpg)|LED(Display panel)![](https://github.com/Q-division-2020-2021-even/Repo-08/blob/main/led.jpg)|VDFs![](https://github.com/Q-division-2020-2021-even/Repo-08/blob/main/vdfs.jpg)||
+|Turn machine on/off|Toggle switch![](https://github.com/Q-division-2020-2021-even/Repo-08/blob/main/toggle.jpg)|Switch![](https://github.com/Q-division-2020-2021-even/Repo-08/blob/main/electric%20switch.jpg)|On\Off button![](https://github.com/Q-division-2020-2021-even/Repo-08/blob/main/on%20or%20off.jpg)|Push button![](https://github.com/Q-division-2020-2021-even/Repo-08/blob/main/push%20button.jpg)|
+|Repitition of music|Microprocessor![](https://github.com/Q-division-2020-2021-even/Repo-08/blob/main/microprocessor.jpg)|Buzzer![]( https://github.com/Q-division-2020-2021-even/Repo-08/blob/main/buzzer.jpg)|Bluetooth speaker![](https://github.com/Q-division-2020-2021-even/Repo-08/blob/main/bluetooth%20speakers.jpg)|Speaker ![](https://github.com/Q-division-2020-2021-even/Repo-08/blob/main/speaker.jpg)|
 
  
 ## Activity 4 
