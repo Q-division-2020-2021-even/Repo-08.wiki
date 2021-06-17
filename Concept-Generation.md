@@ -10,7 +10,7 @@
 |Sensing the drums to produce the drum beat|Proximity Sensor|Tilt sensor|Photoelectyric sensor|Ultrasonic sensor
 |Display choices as an input.|Mobile /Laptop|LED(Display panel)|VDFs||
 |Turn machine on/off|Toggle switch|Switch|On\Off button|Push button|
-|Repitition of music|Microprocessor|Buzzer|Mic|Speaker |
+|Repitition of music|Microprocessor|Buzzer|Bluetooth speaker|Speaker |
 
  
 ## Activity 4 
@@ -32,10 +32,10 @@
 ![](https://github.com/Q-division-2020-2021-even/Repo-08/blob/main/photo_2021-06-13_19-57-03.jpg)
 
 ## Design_1754
-![](https://github.com/Q-division-2020-2021-even/Repo-08/blob/main/photo_2021-06-13_19-57-10.jpg)
+
 
 ## Design_1741
-![](https://github.com/Q-division-2020-2021-even/Repo-08/blob/main/photo_2021-06-14_12-58-57.jpg)
+
 
 
 
