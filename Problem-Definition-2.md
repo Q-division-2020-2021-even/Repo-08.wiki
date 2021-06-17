@@ -9,7 +9,7 @@
 |5.|The machine should be light weight and small.|Children|Common with 7|
 |6.|The bot should be safe for children.|Teacher|Common with 12|
 |7.|Its better if the machine acquires minimum space as possible.|Teacher|Common with 5|
-
+|8.|The bot should be cost effective.|Teacher|Unique
 # Task D: Combine Constraints for user 01 and user 02 
 
 |Sl.No|List all Objectives|User Name|Write (Common, unique, Contradictory*)|
