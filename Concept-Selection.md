@@ -43,3 +43,6 @@
 ||Size of bot|	-6|	It occupies more space compared to datum|
 ||Cost	|9	|It expensive as compare datum|
 
+## Final Design Selection:
+![](https://github.com/Q-division-2020-2021-even/Repo-08/blob/main/4th%20design.jpg)
+
