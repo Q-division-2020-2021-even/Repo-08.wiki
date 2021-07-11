@@ -42,6 +42,25 @@ Total torque= T*FOS
             = 1.014kg-cm
 
 Therefore, 2 DC motor of 100rpm each is required.
+
+
+### Battery Sizing
+
+|Sl.no.|Parts name|Voltage|Current|
+|------|----------|-------|-------|
+|1.|2 DC motor|12V|600mA|
+|2.|1 LED|5V|20mA|
+|3.|1 Arduino|5V|100mA|
+
+* For 12V the total current required is 600mA i.e 0.6A
+* For 5V the total current required by is 120mA i.e 0.12A
+
+Assuming FOS as 1.2, so
+* For 12V adaptor the total current required = 600*1.2= 720mA
+*For 5V adaptor the total current required= 120*1.2= 144mA
+
+Therefore, we need 12V and 5V adaptor each of 1A current ratings.
+
          
         
 
