@@ -57,7 +57,7 @@ Therefore, 2 DC motor of 100rpm each is required.
 
 Assuming FOS as 1.2, so
 * For 12V adaptor the total current required = 600* 1.2= 720mA
-*For 5V adaptor the total current required= 120* 1.2= 144mA
+* For 5V adaptor the total current required= 120* 1.2= 144mA
 
 Therefore, we need 12V and 5V adaptor each of 1A current ratings.
 
