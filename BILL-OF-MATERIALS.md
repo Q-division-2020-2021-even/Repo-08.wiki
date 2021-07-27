@@ -12,4 +12,5 @@
 |8.|Nuts|steel|diameter-4mm, thickness-3mm|---|10|
 |9.|LED|---|volt-5V|---|1|
 |10.|DC motor|----|12V, 100rpm|---|2|
-     
+|11.|Drum stand|Stee|----|----|1|
+|12.|Connectors|---|---|---|1|    
